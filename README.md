@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/savytech741/national-statistics-site/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 [![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/savytech741/national-statistics-site/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
-**NaijaStat — Nigeria in Numbers.** An independent explorer of Nigeria's official statistics: population, economy, all 36 states + FCT, health and education — with real published figures and their sources on every page. It runs in a browser from static files with no network request, on desktop and on a phone.
+**NaijaStat — Nigeria in Numbers.** An independent explorer of Nigeria's official statistics: population, economy, all 36 states + FCT, health and education — every figure shown with the real published number and its source. It runs in a browser from static files, makes no network request at all, and works on desktop and on a phone.
 
 - **Overview** — headline indicators, population growth since 1963, GDP 2015–2023, what the economy is made of.
 - **Population** — age structure, census history, the ten most populous states.
@@ -13,7 +13,7 @@
 - **Health & Education** — life expectancy, mortality, literacy, out-of-school children.
 - **Data & Sources** — every figure traced to its publisher: NPC, NBS, World Bank, UN, WHO, UNAIDS, UNICEF, UNESCO, OPEC.
 
-Figures are shown as published — state populations are the 2006 Census Final Results (gazetted 2009); national series are World Bank / NBS / UN as labelled. Nothing is estimated by this site.
+Numbers are shown exactly as published — state populations are the 2006 Census Final Results (gazetted 2009); national series are World Bank / NBS / UN as labelled. This site estimates nothing.
 
 ## Run it
 
